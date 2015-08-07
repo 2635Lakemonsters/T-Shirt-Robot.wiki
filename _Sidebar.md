@@ -1,3 +1,5 @@
 * [Home](https://github.com/2635Lakemonsters/T-Shirt-Robot/wiki)
 * [Robot Information] (https://github.com/2635Lakemonsters/T-Shirt-Robot/wiki/Robot-Information)
+  * [Electrical Information] (https://github.com/2635Lakemonsters/T-Shirt-Robot/wiki/Electrical-Information)
+  * [Software Information] (https://github.com/2635Lakemonsters/T-Shirt-Robot/wiki/Software-Information)
   * [Go here for problems] (https://google.com)
