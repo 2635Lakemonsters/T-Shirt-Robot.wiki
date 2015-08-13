@@ -10,6 +10,11 @@ id_VARIABLENAMEALLCAPS
 
 ##Variables used for Objects
 Any variables used to reference objects, such as Talons and whatnot, should be in the following
-format (Camel Case).
+format (CamelCase).
 
 objectVariableName
+
+##Methods
+Despite what we've been doing, methods should be in CamelCase.
+
+thisIsAMethod
