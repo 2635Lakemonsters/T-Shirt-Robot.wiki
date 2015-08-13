@@ -2,7 +2,7 @@
 
 Put information regarding talon ID's, sensor ports, and anything else you do here. Be sure to make it sensible and clean. If a template was prepared, follow it. If you have issues writing in markdown, see Software for assistance.
 
-**NOTE: ID's WERE FILLED IN BEFORE BUILDING. UPDATE WITH ACTUAL ID'S AND REMOVE THIS MESSAGE ONCE DONE.**
+**NOTE: These ID's ARE THE SPEC unless marked otherwise. When wiring the robot, USE THESE ID's.**
 
 ##Talon ID's
 |Name|PWM ID|
@@ -18,4 +18,9 @@ Put information regarding talon ID's, sensor ports, and anything else you do her
 |----|-------|
 |Ultra Left| ?|
 |Ultra Right| ?|
+
+##Relay ID's
+|Device|Pin ID|
+|------|------|
+|Solenoid|1|
  
