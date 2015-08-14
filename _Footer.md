@@ -1,10 +1,10 @@
-if(problem)
-{
-   blame(softwareTeam);
-}
+    if(problemExists)
+    {
+       blame(softwareTeam);
+    }
 
-if(responsibleParty !== softwareTeam)
-{
-   softwareTeam.laugh();
-   blame(hardware);
-}    
+    if(responsibleParty !== softwareTeam)
+    {
+       softwareTeam.laugh();
+       blame(hardware);
+    }    
