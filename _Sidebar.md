@@ -2,5 +2,5 @@
 * [Robot Information] (https://github.com/2635Lakemonsters/T-Shirt-Robot/wiki/Robot-Information)
   * [Electrical Information] (https://github.com/2635Lakemonsters/T-Shirt-Robot/wiki/Electrical-Information)
   * [Software Information] (https://github.com/2635Lakemonsters/T-Shirt-Robot/wiki/Software-Information)
-    * [Launcher Class Documentation] (https://github.com/2635Lakemonsters/T-Shirt-Robot/wiki/Using-the-Launcher-Class)
+    * [Launcher Class Doc] (https://github.com/2635Lakemonsters/T-Shirt-Robot/wiki/Using-the-Launcher-Class)
   * [Go here for problems] (https://google.com)
