@@ -12,6 +12,7 @@ Put information regarding talon ID's, sensor ports, and anything else you do her
 |Right Motor 1| PWM 3|
 |Right Motor 2| PWM 4|
 |Barrel Motor| PWM 5|
+|Elevation Motor| PWM 6|
 
 ##Sensor ID's
 |Name|Port ID|
