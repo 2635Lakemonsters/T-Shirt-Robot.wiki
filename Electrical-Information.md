@@ -24,4 +24,6 @@ Put information regarding talon ID's, sensor ports, and anything else you do her
 |Device|Pin ID|
 |------|------|
 |Solenoid|1|
+|Train Horn|2|
+|Klaxon|3|
  
