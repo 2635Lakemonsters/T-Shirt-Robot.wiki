@@ -14,9 +14,10 @@ Put information regarding talon ID's, sensor ports, and anything else you do her
 |Barrel Motor| PWM 5|
 |Elevation Motor| PWM 6|
 
-##Sensor ID's
+##Digital I/O's
 |Name|Port ID|
 |----|-------|
+|Trigger| 1|
 |Ultra Left| ?|
 |Ultra Right| ?|
 
