@@ -18,6 +18,8 @@ Put information regarding talon ID's, sensor ports, and anything else you do her
 |Name|Port ID|
 |----|-------|
 |Trigger| 1|
+|Upper Limit| 2|
+|Lower Limit| 3|
 |Ultra Left| ?|
 |Ultra Right| ?|
 
