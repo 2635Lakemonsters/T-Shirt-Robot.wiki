@@ -17,9 +17,12 @@ Put information regarding talon ID's, sensor ports, and anything else you do her
 ##Digital I/O's
 |Name|Port ID|
 |----|-------|
-|Trigger| 1|
+|Lower Limit| 1|
 |Upper Limit| 2|
-|Lower Limit| 3|
+|Rotation Encoder 1| 7|
+|Rotation Encoder 2|8|
+|Lift Encoder 1|9|
+|Lift Encoder 2|10|
 |Ultra Left| ?|
 |Ultra Right| ?|
 
